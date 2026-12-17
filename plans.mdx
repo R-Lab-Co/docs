@@ -18,6 +18,11 @@ and deployed-agent limits. Prices below are in USD.
 The dash means that deployment on your infrastructure is not included in that plan.
 The two deployment limits are separate.
 
+<Note>
+  Deployment on your infrastructure isn't available yet. The limits in that row apply
+  when it opens. Today, every agent you deploy runs on Viorant.
+</Note>
+
 ## Credits and model tiers
 
 Free includes a one-time grant of 2,500 credits. Starter, Pro, and Max include a
@@ -33,8 +38,9 @@ The minimum interval applies to scheduled runs and is enforced by Viorant.
 A schedule that is too frequent for your plan is refused. If a plan change makes
 an existing schedule too frequent, Viorant pauses it.
 
-Max allows schedules every minute. The CLI in `vio` 1.0.7 accepts minute intervals
-from `5m` to `59m`, so that version cannot set a one-minute schedule.
+Max allows schedules every minute. To run more often than every 5 minutes, set the
+schedule in [Sentinel](https://sentinel.viorant.io). `vio` 1.0.9 and earlier accept
+minute intervals from `5m` to `59m`.
 See [CLI schedule options](/cli/schedule#set-a-schedule).
 
 ## View or change your plan
@@ -43,6 +49,6 @@ Your current plan is shown in [Sentinel](https://sentinel.viorant.io/plans).
 [`vio upgrade`](/cli/sign-in#your-plan) opens that page from the terminal.
 
 <Note>
-  `vio` 1.0.7 can display Max as Pro for compatibility. Your Max allowances still
-  apply. Check Sentinel for your current plan.
+  `vio` 1.0.9 and earlier show Max as Pro. Your Max allowances still apply. Check
+  Sentinel for your current plan.
 </Note>

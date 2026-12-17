@@ -64,8 +64,9 @@ vio schedule <id> --every 1d --at 09:30 --tz Europe/London
   (`vio schedule <id> --every 1h`) and the existing input carries forward unchanged.
 
 <Note>
-  Max allows a one-minute schedule on the server. The CLI in `vio` 1.0.7 accepts
-  minute intervals from `5m` to `59m`, so that version cannot set a one-minute schedule.
+  To run more often than every 5 minutes on Max, set the schedule in
+  [Sentinel](https://sentinel.viorant.io). `vio` 1.0.9 and earlier accept minute
+  intervals from `5m` to `59m`.
 </Note>
 
 Turn it on and off, or clear it outright:
