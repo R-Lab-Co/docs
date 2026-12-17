@@ -122,7 +122,8 @@
           {
             "group": "Help",
             "pages": [
-              "troubleshooting"
+              "troubleshooting",
+              "telemetry"
             ]
           }
         ]
